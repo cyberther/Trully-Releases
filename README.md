@@ -1,6 +1,5 @@
 # Trully – installere
 
-Aici sunt doar fișierele de instalare. Le găsești la **Releases**.
+Aici sunt doar fișierele de instalare pentru Trully pe calculator (Windows). Le găsești la **Releases**: `Trully-Setup-<versiune>.exe`.
 
-- **Trully** (calculator, Windows): `Trully-Setup-<versiune>.exe`, release-urile `vX.Y.Z`
-- **Trully TV** (Android TV): `Trully-TV-<versiune>.apk`, release-urile `tv-vX.Y.Z`
+Aplicația de pe televizor (Trully TV, APK) e în repo-ul Trully-TV-Releases.
